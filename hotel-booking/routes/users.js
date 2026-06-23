@@ -13,7 +13,7 @@ router.get("/", (req, res) => {
   });
 });
 
-// LOGIN
+// LOGIN (ONLY ONE)
 router.post("/login", (req, res) => {
   const { email, password } = req.body;
 
